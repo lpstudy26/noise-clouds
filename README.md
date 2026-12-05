@@ -1,0 +1,1 @@
+Implementation for bachelors thesis about noise-based procedural cloud texture generation.
