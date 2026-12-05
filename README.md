@@ -1,1 +1,1 @@
-Implementation for bachelors thesis about noise-based procedural cloud texture generation.
+Implementierung für die Bachelor-Thesis über Noise-basierte prozedurale Generierung von wolkenähnlichen Texturen.
